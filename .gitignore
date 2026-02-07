@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+myenv/
+venv/
+
+# Django
+db.sqlite3
+
+# Frontend
+node_modules/
